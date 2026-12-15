@@ -1,0 +1,10 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -16,7 +16,6 @@ include = [
+   "/src",
+ ]
+ publish = false
+-readme = "README.md"
+ 
+ [lib]
+ crate-type = ["cdylib"]

@@ -11,6 +11,8 @@ package:
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyromark-${{ version }}.tar.gz
   sha256: 83c371543ccab4d46e8edaef7c64b4ed98a594e3f0ccf5968bfae131ef71f5a7
+  patches:
+    - patches/0001-remove-redundant-cargo-readme-field.patch
 
 build:
   number: 0
