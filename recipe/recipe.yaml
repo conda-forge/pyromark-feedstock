@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyromark
-  version: "0.10.12"
+  version: "0.10.13"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyromark-${{ version }}.tar.gz
-  sha256: 07a880b077dd4cf445a3da90056e821d074d98cf455a80375b097169378d7748
+  sha256: 93a2d1e2b70697194fd6f0a976158786a883e9bfac3ce7830862bcdec6cc0df8
   patches:
     - patches/0001-remove-redundant-cargo-readme-field.patch
 
